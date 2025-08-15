@@ -1,0 +1,38 @@
+{
+  "name": "forex-aggregator",
+  "version": "1.0.0",
+  "description": "Backend service to aggregate forex rates from multiple public APIs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js",
+    "fetch-rates": "node src/jobs/rate-fetcher.js",
+    "scheduler": "node src/jobs/scheduler.js",
+    "test": "node test-api.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "axios": "^1.5.0",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "helmet": "^7.0.0",
+    "express-rate-limit": "^6.10.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "forex",
+    "rates",
+    "aggregator",
+    "api",
+    "nodejs",
+    "express",
+    "mongodb"
+  ],
+  "author": "Forex Aggregator",
+  "license": "MIT"
+}
